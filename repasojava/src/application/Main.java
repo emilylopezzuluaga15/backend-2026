@@ -1,35 +1,32 @@
 package application;
 
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Scanner;
+
 public class Main {
 
+    final static int CURRENT_YEAR = 2026;
     public static void main(String[] args) {
-        System.out.println("Hello, world!");
-        String name;
-        int age;
-        boolean female;
 
+        final String GREETING_MESSAGE = "Saludo estudiante de java";
 
-        name = "Ana";
-        age = 30;
-        female = true;
+        String[] namesEstudents = {"Laura", "Pablo", "Maria","Juan","Ana"};
+        int[] birthYears = {2000,2004,2008,1991,1997};
 
-        System.out.println("My name is " + name);
-        System.out.println("I am " + age + "Years old");
-        System.out.println("Am I female?" + female);
+        List<int[]> agesStudentList = new ArrayList<>();
 
-
-        final int CURRENTYEAR = 2026;
-        int currentYear = 2026;
-        int birthYear = 1996;
-        int calculatedAge = currentYear - birthYear;
-        System.out.println("Calculated age: " + calculatedAge);
-
-
-        for (int i = 1; i <= 10; i++) {
-            System.out.println("Iteration: " + i);
-        }
-
+        show_Message(GREETING_MESSAGE);
     }
+
+    static void show_Message(String message) {
+        System.out.println(message);
+    }
+
+    static int calculateAge(int birthYear) {
+        return CURRENT_YEAR - birthYear;
+    }
+
 
 }
 
